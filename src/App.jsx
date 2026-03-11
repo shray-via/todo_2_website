@@ -113,8 +113,9 @@ function App() {
                     >
                       <span className="me-3">{todo.text}</span>
                       <Button
-                        variant="outline-danger"
+                        variant="orange"
                         size="sm"
+                        className="btn-pill"
                         onClick={() => handleDeleteTodo(todo.id)}
                         style={{ minWidth: '80px', minHeight: '38px' }}
                       >

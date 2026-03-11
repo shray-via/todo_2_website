@@ -1,0 +1,25 @@
+/* Custom orange button */
+.btn-orange {
+  background-color: #ff6b35;
+  border-color: #ff6b35;
+  color: white;
+}
+
+.btn-orange:hover {
+  background-color: #e55a2b;
+  border-color: #e55a2b;
+  color: white;
+}
+
+.btn-orange:focus-visible,
+.btn-orange:active {
+  background-color: #e55a2b;
+  border-color: #e55a2b;
+  color: white;
+  box-shadow: 0 0 0 0.25rem rgba(255, 107, 53, 0.5);
+}
+
+/* More rounded button (pill shape) */
+.btn-pill {
+  border-radius: 2rem;
+}
